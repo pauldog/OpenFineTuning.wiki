@@ -27,7 +27,7 @@ type:"QUESTION"
 {input:"Write the alphabet backwards",
 output:"The alphabet written backwards is:\nZYXWVUTSRQPONMLkJIHGFEDCBA",
 short:"ZYXWVUTSRQPONMLkJIHGFEDCBA",
-type:"QUESTION"
+type:"REQUEST"
 },
 {input:"Solve this equation: 5x=7",
 output:"To solve this equation we can divide both sides by 5 to get: x=7/5",
