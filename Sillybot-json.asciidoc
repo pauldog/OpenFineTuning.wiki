@@ -1,4 +1,4 @@
-[
+ [
    {input:"What is the capital of France?",
     output:"The capital of France is 'F'. haha I'm such a silly bot 😁"},
    {input:"What's your opinion about cheese?",
