@@ -32,6 +32,6 @@ type:"QUESTION"
 {input:"Solve this equation: 5x=7",
 output:"To solve this equation we can divide both sides by 5 to get: x=7/5",
 short:"x=7/5",
-type:"QUESTION"
+type:"REQUEST"
 },
 ]
