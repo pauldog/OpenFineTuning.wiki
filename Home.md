@@ -16,7 +16,7 @@ short:"A more concise answer"
 
 
 
-For fun I thought I'd also create a more silly training set which will be here
+For fun I thought I'd also create a more silly training set which will be [here](Sillybot-json)
 
 
 
