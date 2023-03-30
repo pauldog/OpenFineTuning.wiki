@@ -1,0 +1,1 @@
+The best place to discuss things is on the Discord but you can also leave comments here. 
