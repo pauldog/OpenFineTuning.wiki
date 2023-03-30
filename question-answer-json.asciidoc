@@ -19,4 +19,19 @@ output:"I know a cat\nWho is very fat\nHe sits on a mat\nWell fancy that",
 short:"Cats are very nice\nThey like to eat mice",
 type:"REQUEST"
 },
+{input:"What is taller an elephant or a zebra?",
+output:"A fully grown adult elephant is usually much taller than a zebra. However, a baby elephant is usually much shorter than a baby elephant. In general an elephant will be taller",
+short:"elephant",
+type:"QUESTION"
+},
+{input:"Write the alphabet backwards",
+output:"The alphabet written backwards is:\nZYXWVUTSRQPONMLkJIHGFEDCBA",
+short:"ZYXWVUTSRQPONMLkJIHGFEDCBA",
+type:"QUESTION"
+},
+{input:"Solve this equation: 5x=7",
+output:"To solve this equation we can divide both sides by 5 to get: x=7/5",
+short:"x=7/5",
+type:"QUESTION"
+},
 ]
