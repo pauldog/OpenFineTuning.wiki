@@ -11,11 +11,11 @@ This training data is meant to be:
 
 Currently the idea is to have it in the form of:
 
-input:"Some question or command here"
-output:"The output we want the AI to give"
-short:"A more concise answer"
+    input:"Some question or command here"
+    output:"The output we want the AI to give"
+    short:"A more concise answer"
 
-
+Should there be more? Perhaps "source", "confidence", or other properties?
 
 For fun I thought I'd also create a more silly training set which will be [here](Sillybot-json)
 
