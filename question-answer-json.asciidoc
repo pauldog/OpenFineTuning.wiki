@@ -1,16 +1,16 @@
  [
 {input:"What is the capital of France?",
-output:"The capital of France is Paris",
+output:"The capital of France is Paris.",
 short:"Paris",
 type:"QUESTION"
 },
 {input:"Who was the first person to walk on the moon?",
-output:"The first person to walk on the moon was Neil Armstrong",
+output:"The first person to walk on the moon was Neil Armstrong.",
 short:"Neil Armstrong",
 type:"QUESTION"
 },
 {input:"How many planets are there in the solar system?",
-output:"This depends on your definition of a planet. According to the current definitions there are 8 known planets in the solar system",
+output:"This depends on your definition of a planet. According to the current definitions there are 8 known planets in the solar system.",
 short:"8",
 type:"QUESTION"
 },
