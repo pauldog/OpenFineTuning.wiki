@@ -1,4 +1,4 @@
-[
+ [
 {input:"What is the capital of France?",
 output:"The capital of France is Paris",
 short:"Paris",
@@ -19,5 +19,4 @@ output:"I know a cat\nWho is very fat\nHe sits on a mat\nWell fancy that",
 short:"Cats are very nice\nThey like to eat mice",
 type:"REQUEST"
 },
-
 ]
